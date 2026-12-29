@@ -2480,3 +2480,14 @@ html .ui-button.ui-state-disabled:active {
 
 /* YoungXCode preview branding */
 .yx-hotel-brand{display:inline-flex!important;flex-direction:column;gap:2px;color:#fff!important;font-family:Georgia,serif;font-size:25px;font-weight:700;letter-spacing:2px;line-height:1.05;text-decoration:none!important}.yx-hotel-brand span{font-family:Arial,sans-serif;font-size:9px;letter-spacing:2.1px;font-weight:600}.yx-design-credit{padding:16px 12px;text-align:center;background:#101b2b;border-top:2px solid #e7b75a}.yx-design-credit a{color:#fff;font-size:13px;font-weight:600;letter-spacing:.35px;text-decoration:none}.yx-design-credit a:hover{color:#e7b75a}.yx-contact-note{padding:36px;text-align:center;background:#f5f5f5}.yx-contact-note a{color:#b38a43;font-weight:600}@media(max-width:767px){.yx-hotel-brand{font-size:20px}.yx-design-credit{padding:13px 8px}}
+
+/* Header credit and restored Roberto homepage branding */
+.yx-header-credit{margin-left:auto!important;display:flex!important;align-items:center;justify-content:flex-end}
+.yx-header-credit a{color:#fff!important;font-size:12px;font-weight:600;letter-spacing:.35px;text-decoration:none}
+.yx-header-credit a:hover{color:#1cc3b2!important}
+.yx-hotel-brand{display:inline-flex!important;flex-direction:column;gap:2px;color:#fff!important;font-family:Georgia,serif;font-size:25px;font-weight:700;letter-spacing:2px;line-height:1.05;text-decoration:none!important}
+.yx-hotel-brand span{font-family:Arial,sans-serif;font-size:9px;letter-spacing:2.1px;font-weight:600}
+.yx-design-credit{padding:13px 12px;text-align:center;background:#101b2b;border-top:2px solid #1cc3b2}
+.yx-design-credit a{color:#fff;font-size:13px;font-weight:600;letter-spacing:.35px;text-decoration:none}
+.yx-design-credit a:hover{color:#1cc3b2}
+@media(max-width:767px){.yx-header-credit{justify-content:flex-start;margin-top:7px!important}.yx-header-credit a{font-size:10px}.yx-hotel-brand{font-size:20px}.yx-design-credit{padding:12px 8px}}
