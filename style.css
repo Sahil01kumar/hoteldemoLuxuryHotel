@@ -2477,3 +2477,6 @@ html .ui-button.ui-state-disabled:active {
       margin-bottom: 0; }
 
 /*# sourceMappingURL=style.css.map */
+
+/* YoungXCode preview branding */
+.yx-hotel-brand{display:inline-flex!important;flex-direction:column;gap:2px;color:#fff!important;font-family:Georgia,serif;font-size:25px;font-weight:700;letter-spacing:2px;line-height:1.05;text-decoration:none!important}.yx-hotel-brand span{font-family:Arial,sans-serif;font-size:9px;letter-spacing:2.1px;font-weight:600}.yx-design-credit{padding:16px 12px;text-align:center;background:#101b2b;border-top:2px solid #e7b75a}.yx-design-credit a{color:#fff;font-size:13px;font-weight:600;letter-spacing:.35px;text-decoration:none}.yx-design-credit a:hover{color:#e7b75a}.yx-contact-note{padding:36px;text-align:center;background:#f5f5f5}.yx-contact-note a{color:#b38a43;font-weight:600}@media(max-width:767px){.yx-hotel-brand{font-size:20px}.yx-design-credit{padding:13px 8px}}
